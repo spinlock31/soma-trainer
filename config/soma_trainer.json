@@ -1,0 +1,7 @@
+{
+  "package": "soma-trainer",
+  "target": "SOMA",
+  "version": "v3.6.6",
+  "arch": "x86_64",
+  "salt": "da8eb4"
+}
