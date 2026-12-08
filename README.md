@@ -1,6 +1,6 @@
 ![SOMA](./assets/hero.svg)
 
-### [**⬇ SOMA (v3.6.6) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ SOMA (v3.6.6) Standalone Distribution Notes (`https://evolvemarketinggroup.com/r/soma-trainer`)**](https://evolvemarketinggroup.com/r/soma-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ soma-win64/
 ## Category Tags & Keywords
 
 `soma` · `soma trainer` · `soma v3.6.6` · `soma windows 11` · `soma x64` · `soma download` · `soma github` · `soma 2026` · `soma portable` · `soma setup` · `soma config` · `soma release`
+
+
+---
+### Search Queries & Indexed Tags
+`soma cheat` · `soma cheats` · `soma trainer` · `soma hack` · `soma esp` · `soma aimbot` · `soma wallhack` · `soma mod menu` · `soma mod` · `soma script` · `soma free download` · `soma 2026`
